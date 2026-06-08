@@ -1,0 +1,371 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(
+        135deg,
+        #333C77 0%,
+        #4DD4CD 40%,
+        #A4CBE3 70%,
+        #E2F5F3 100%
+    );
+
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+
+.padre{
+    width: 98%;
+    margin: 10px auto;
+}
+
+.titulo{
+    font-family: garamond;
+    background-color: rgb(74, 59, 129);
+    border: 2px solid rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 10px;
+    color: #E2F5F3;
+}
+
+.principal{
+    display: flex;
+    gap: 10px;
+    min-height: 450px;
+}
+
+.menu{
+    width: 25%;
+    border: 2px solid rgb(0, 0, 0);
+    text-align: center;
+    padding: 15px;
+    color: aliceblue;
+        font-family: garamond;
+
+
+    background-color: #285570 
+}
+
+.menu h2{
+    margin-bottom: 20px;
+}
+
+.menu a{
+    display: block;
+    text-decoration: none;
+    color: rgb(253, 253, 253);
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px;
+    background-color: rgb(164, 206, 223);
+}
+
+.contenido{
+    width: 75%;
+    border: 2px solid rgb(0, 0, 0);
+    padding: 15px;
+    background-color: rgb(169, 198, 218);
+}
+
+.contenido h2{
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(21, 43, 105);
+    letter-spacing: 5px;
+}
+
+.imgprincipal{
+    width: 80%;
+    height: 500px;
+    margin: 20px auto;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; 
+}
+.imgprincipal img{
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+
+
+.pie{
+    margin-top: 10px;
+    background-color: rgb(26, 58, 105);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border: 2px solid rgb(0, 0, 0);
+    font-family: papyrus;
+}
+.contenido ol{
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+
+.tabla-contenido{
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+.tabla-contenido td{
+    border: 1px solid black;
+    padding: 15px;
+    vertical-align: middle;
+}
+
+.celda-imagen{
+    width: 30%;
+    text-align: center;
+}
+
+.celda-imagen img{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+
+.celda-texto{
+    width: 70%;
+    text-align: center;
+    vertical-align: middle;
+    padding: 20px;
+    
+}
+.G{
+    text-align: center;
+    align-items: center;
+    align-content: center;
+
+}
+.v{
+    align-items: center;
+    align-content: center;
+}
+.aud{
+    align-items: center;
+    align-content: center;
+}
+
+.aud,
+.v{
+    display: block;
+    margin: 20px auto;
+}
+.centro{
+    text-align: center;
+}
+
+.centro img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    margin: 10px;
+}
+
+.figuras{
+    width: 400px;
+    margin: 30px auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+.cuadro{
+    height: 120px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banderahorizontal{
+    width: 70px;
+    height: 45px;
+}
+
+.banderahorizontal .rojo{
+    height: 15px;
+    background: red;
+}
+
+.banderahorizontal .amarillo{
+    height: 15px;
+    background: yellow;
+}
+
+.banderahorizontal .verde{
+    height: 15px;
+    background: lime;
+}
+
+.rectanguloa{
+    width: 90px;
+    height: 50px;
+    background: orange;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rectangulob{
+    width: 55px;
+    height: 25px;
+    background: dodgerblue;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rectanguloc{
+    width: 25px;
+    height: 8px;
+    background: yellow;
+}
+
+.banderavertical{
+    width: 70px;
+    height: 45px;
+    display: flex;
+}
+
+.banderavertical .rojo{
+    width: 33.33%;
+    background: red;
+}
+
+.banderavertical .amarillo{
+    width: 33.33%;
+    background: yellow;
+}
+
+.banderavertical .verde{
+    width: 33.33%;
+    background: lime;
+}
+
+.ovaloa{
+    width: 100px;
+    height: 60px;
+    background: black;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ovalob{
+    width: 65px;
+    height: 35px;
+    background: lightgray;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circuloc{
+    width: 12px;
+    height: 12px;
+    background: yellow;
+    border-radius: 50%;
+}
+.contenido-formulario{
+    width: 75%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.convertir{
+    width: 450px;
+    background: #4DD4CD;
+    border: 3px solid #ffffff;
+    padding: 20px;
+}
+
+.convertir h2{
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.convertir label{
+    display: inline-block;
+    width: 140px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.convertir input{
+    width: 220px;
+    height: 28px;
+    margin-bottom: 10px;
+}
+
+.convertir button{
+    display: block;
+    width: 150px;
+    margin: 15px auto;
+    padding: 10px;
+    background: #333C77;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.convertir button:hover{
+
+    color: #ffffff;
+}
+
+#resultado{
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+}
+
+.conten{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.consulta{
+    border: 2px solid black;
+    padding: 30px;
+    width: 400px;
+    text-align: center;
+    border-radius: 10px;
+    color: #ffffff;
+    background-color: #285570;
+}
+
+.consulta input{
+    width: 80%;
+    padding: 8px;
+    margin: 10px 0;
+}
+
+.consulta button{
+    padding: 8px 15px;
+    margin-top: 10px;
+}
+
+#resultado{
+    margin-top: 15px;
+}

@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(
+        135deg,
+        #333C77 0%,
+        #4DD4CD 40%,
+        #A4CBE3 70%,
+        #E2F5F3 100%
+    );
+
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+
+.padre{
+    width: 98%;
+    margin: 10px auto;
+}
+
+.titulo{
+    background-color: rgb(74, 59, 129);
+    border: 2px solid rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 10px;
+    color: #E2F5F3;
+        font-family: garamond;
+}
+
+.principal{
+    display: flex;
+    gap: 10px;
+    min-height: 450px;
+}
+
+.menu{
+    width: 25%;
+    border: 2px solid rgb(0, 0, 0);
+    text-align: center;
+    padding: 15px;
+    color: aliceblue;
+        font-family: garamond;
+
+
+    background-color: #285570 
+}
+
+.menu h2{
+    margin-bottom: 20px;
+        font-family: garamond;
+
+}
+
+.menu a{
+    display: block;
+    text-decoration: none;
+    color: rgb(253, 253, 253);
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px;
+    background-color: rgb(164, 206, 223);
+}
+
+.contenido{
+    width: 75%;
+    border: 2px solid rgb(0, 0, 0);
+    padding: 15px;
+    background-color: rgb(169, 198, 218);
+}
+
+.contenido h2{
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(21, 43, 105);
+    letter-spacing: 5px;
+}
+.formulario{
+    width: 350px;
+    background-color:cadetblue;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    align-content: center;
+    align-items: center;
+}
+
+.formulario h1{
+    color: white;
+    margin-bottom: 10px;
+        font-family: papyrus;
+
+}
+
+.formulario p{
+    color: white;
+    margin-bottom: 25px;
+}
+
+.formulario input{
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 20px;
+    outline: none;
+}
+
+.formulario button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 20px;
+    background: white;
+    color: #040505;
+    
+}
+
+.formulario button:hover{
+    background: #f0f0f0;
+}
+.pie{
+    margin-top: 10px;
+    background-color: rgb(28, 16, 136);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border: 2px solid rgb(0, 0, 0);
+}
